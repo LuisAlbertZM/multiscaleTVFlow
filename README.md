@@ -37,10 +37,14 @@ The main functionality is as follows:
 ## Cite
 If you use this code in your own work, please cite our paper:
 
-<a id="1">[1]</a> "Multi-Scale Roto-Translational Total Variation Flow."
+<a id="1">[1]</a> Duits, R., Sherry, F.M., Vis, L., Zavala Mondragón, L.A. "Multi-Scale Roto-Translational Total Variation." arXiv preprint (2026). https://doi.org/10.48550/arXiv.2612.05485
 ```
-@misc{MSRTV,
-  title =        {{Multi-Scale Roto-Translational Total Variation Flow}}
+@article{Duits2026MSRTV,
+  author =       {Duits, Remco and Sherry, Finn Michael and Vis, Leanne and Zavala Mondrag\'{o}n, Luis Albert},
+  title =        {{Multi-Scale Roto-Translational Total Variation}},
+  year =         {2026},
+  journal =      {arXiv preprint},
+  doi =          {10.48550/arXiv.2612.05485}
 }
 ```
 

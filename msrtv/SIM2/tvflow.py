@@ -9,7 +9,9 @@ Compute the SIM(2) TV Flow, using PyTorch.[1] The primary methods are:
   2. `compute_timestep`: compute a timestep for the explicit scheme.
 
 References:
-  [1]: "Multi-Scale Roto-Translational Total Variation Flow."
+  [1]: R. Duits, F.M. Sherry, L. Vis, and L.A. Zavala Mondragón.
+    "Multi-Scale Roto-Translational Total Variation." arXiv preprint (2026).
+    DOI:10.48550/arXiv.2612.05485.
   [2]: A. Chambolle and Th. Pock.
     "Total roto-translational variation." In: Numerische Mathematik 142
     (2019), pp. 611--666.
@@ -71,7 +73,10 @@ def denoise(
         `T`.
 
     References:
-        [1]: "Multi-Scale Roto-Translational Total Variation Flow."
+        [1]: R. Duits, F.M. Sherry, L. Vis, and L.A. Zavala Mondragón.
+          "Multi-Scale Roto-Translational Total Variation." arXiv preprint
+          (2026).
+          DOI:10.48550/arXiv.2612.05485.
         [2]: A. Chambolle and Th. Pock.
           "Total roto-translational variation." In: Numerische Mathematik 142
           (2019), pp. 611--666.
@@ -244,8 +249,10 @@ def compute_timestep(
         timestep, taking values greater than 0.
 
     References:
-        [1]: "Multi-Scale Roto-Translational Total Variation Flow."
-          In: Scale Space and Variational Methods in Computer Vision (2027).
+        [1]: R. Duits, F.M. Sherry, L. Vis, and L.A. Zavala Mondragón.
+          "Multi-Scale Roto-Translational Total Variation." arXiv preprint
+          (2026).
+          DOI:10.48550/arXiv.2612.05485.
     """
     max_a = a**(S - 1)
     return 2 / (
